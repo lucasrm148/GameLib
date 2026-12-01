@@ -1,0 +1,58 @@
+:root {
+  /* Color palette tokens — overrideable by external themes */
+  --color-bg: #0f1117;
+  --color-surface: #171b24;
+  --color-surface-elevated: #1f2533;
+  --color-surface-hover: #272f40;
+  --color-border: #2c3547;
+  --color-border-strong: #3d4961;
+
+  --color-text: #eef2f8;
+  --color-text-muted: #9aa5b8;
+  --color-text-inverse: #0f1117;
+
+  --color-accent: #5b8cff;
+  --color-accent-hover: #749fff;
+  --color-accent-subtle: rgba(91, 140, 255, 0.16);
+
+  --color-success: #34d399;
+  --color-success-subtle: rgba(52, 211, 153, 0.16);
+  --color-warning: #fbbf24;
+  --color-warning-subtle: rgba(251, 191, 36, 0.16);
+  --color-danger: #f87171;
+  --color-danger-hover: #fb8b8b;
+  --color-danger-subtle: rgba(248, 113, 113, 0.16);
+
+  /* Spacing scale */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-pill: 999px;
+
+  /* Typography */
+  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-md: 1rem;
+  --font-size-lg: 1.25rem;
+  --font-size-xl: 1.5rem;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.24);
+  --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.42);
+
+  /* Layout variables (controlled by Layout Engine) */
+  --layout-grid-min-col: 260px;
+  --layout-details-width: 380px;
+  --layout-sidebar-width: 240px;
+  --layout-modal-max-width: 620px;
+  --layout-modal-backdrop-blur: 0px;
+}

@@ -1,0 +1,30 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px var(--space-sm);
+  border-radius: var(--radius-pill);
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.installed {
+  background-color: var(--color-success-subtle);
+  color: var(--color-success);
+}
+
+.missing_files {
+  background-color: var(--color-danger-subtle);
+  color: var(--color-danger);
+}
+
+.not_installed,
+.unknown {
+  background-color: var(--color-surface-elevated);
+  color: var(--color-text-muted);
+}
+
+.streaming {
+  background-color: var(--color-accent-subtle);
+  color: var(--color-accent);
+}

@@ -1,0 +1,17 @@
+[package]
+name = "gaming_infra"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+
+[dependencies]
+async-trait.workspace = true
+chrono.workspace = true
+gaming_core = { path = "../core" }
+serde_json.workspace = true
+sqlx.workspace = true
+tokio.workspace = true
+
+[dev-dependencies]
+chrono.workspace = true
+uuid.workspace = true

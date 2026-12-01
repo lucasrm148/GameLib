@@ -1,0 +1,24 @@
+[package]
+name = "gaming_organization"
+version.workspace = true
+description = "Gaming Organization — cross-platform local-first game library manager"
+authors.workspace = true
+edition.workspace = true
+
+[lib]
+name = "gaming_organization_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+gaming_adapters = { path = "../crates/adapters" }
+gaming_core = { path = "../crates/core" }
+gaming_infra = { path = "../crates/infra" }
+serde.workspace = true
+serde_json.workspace = true
+tauri = { version = "2", features = ["protocol-asset"] }
+tauri-plugin-dialog = "2"
+tauri-plugin-opener = "2"
+tokio.workspace = true
